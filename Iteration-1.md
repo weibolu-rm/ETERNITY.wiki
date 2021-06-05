@@ -14,7 +14,7 @@ This involves an archived submission of an initial version software project glos
 - Conduct N Interviews
 - Analyze Interview Results
 - Define Functions
-- ~~Map Functions To Team Members~~
+- ~~Map Functions To Team Members~~ [Function Assignments](https://github.com/weibolu-rm/ETERNITY/wiki/Function-Assignments)
 
 # Deliverable 2
 
