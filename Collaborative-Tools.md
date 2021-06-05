@@ -1,4 +1,4 @@
-- **Discord:** Discord is a voice, video and text communication service [Discord](https://discord.com/brand-new/company). We chose it for the following reasons:
+- **Discord:** Discord is a voice, video and text communication service [[Discord](https://discord.com/brand-new/company)]. We chose it for the following reasons:
 
     **1. Familiarity:** All members of the group had previously used Discord, so everyone was already familiar with the interface and basic set of features. No extra time was needed to learn it.
 
@@ -8,7 +8,7 @@
 
     **3. Portability:** Discord is available on a web browser, as a desktop program, and on mobile devices. This allows us to communicate in nearly all circumstances.
 
-- **GitHub:** A platform where developers build, ship, and maintain their software [GitHub](https://github.com/about). We chose it for the following reasons:
+- **GitHub:** A platform where developers build, ship, and maintain their software [[GitHub](https://github.com/about)]. We chose it for the following reasons:
 
     **1. Version Control:** GitHub builds off of Git, which is a version control system. By using GitHub we are adding version control to our work, allowing us to track positive and negative changes in the software and make changes accordingly.
 It also allows everyone’s code to use the most up-to-date version of other team member’s code. This helps avoid the needless redoing of previous work.
