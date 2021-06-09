@@ -8,11 +8,11 @@ This involves an archived submission of an initial version software project glos
 ## To Do:
 - Create Project Glossary
 - ~~Create List Of Collaboration Patterns/Tools~~ [Collaborative Tools](https://github.com/weibolu-rm/ETERNITY/wiki/Collaborative-Tools)
-- Create N Personas
+- ~~Create N Personas~~
 - Create Use Cases
-- Create Interview Questions
-- Conduct N Interviews
-- Analyze Interview Results
+- ~~Create Interview Questions~~ [Interview](https://github.com/weibolu-rm/ETERNITY/wiki/Interview)
+- ~~Conduct N Interviews~~
+- ~~Analyze Interview Results~~
 - Define Functions
 - ~~Map Functions To Team Members~~ [Function Assignments](https://github.com/weibolu-rm/ETERNITY/wiki/Function-Assignments)
 - ~~Assign Roles~~ [Roles](https://github.com/weibolu-rm/ETERNITY/wiki/Roles)
