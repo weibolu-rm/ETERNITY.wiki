@@ -16,3 +16,6 @@ This page contains the crucial information that relates to iteration 1. This inv
 
 ## [Roles](https://github.com/weibolu-rm/ETERNITY/wiki/Roles) and [Function Assignments](https://github.com/weibolu-rm/ETERNITY/wiki/Function-Assignments)
 These pages discuss how the work of the project was distributed amongst the collaborators. It also explains who worked on which functions.
+
+## [Use Cases](https://github.com/weibolu-rm/ETERNITY/wiki/Use-Cases)
+Both high level and low level use cases that were derived by analyzing the interview transcripts.
