@@ -62,3 +62,9 @@ We've chosen the funnel model of interviews, where we start off with general que
 - [Xavier's Interview](https://docs.google.com/document/d/13zPqx-2OP-Y_PkLx0BCtGvJKX3T-nL6D0uJv2P9hxyc/edit)
 - [Elijah's Interview](https://docs.google.com/document/d/1nuInlGvq-utEF5_Zf5XDT6VQQ7RUvEf0gwpt4zehus0/edit)
 - [Michael's Interview](https://drive.google.com/file/d/1A-3qZLoEWbeDFGjG_eFyWNkcRbg9NS-R/view)
+
+# Interview Highlights
+- Add constants from different fields — Avogadro's number, gravity constant, speed of light, etc.
+- Customizability to differentiate us from other online calculators.
+- People prefer formal notaion (x<sup>y</sup> over x^y)
+- WolframAlpha, SymboLab, and Desmos offer a lot of features.
