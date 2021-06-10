@@ -53,3 +53,12 @@ We've chosen the funnel model of interviews, where we start off with general que
 28. How often do you use trigonometric functions? And when using them, do you prefer to use radians or degrees? Do you like having the ability to switch between them?
 29. Which functions that are generally not on a calculator, would you like to see added?
 30. That’s all for the interview. Do you have any questions for myself or things you’d like to add? Are there things that you’d like to discuss regarding either online calculators, calculators in general, or even different online tools/software? 
+
+# Transcripts
+- [Robert's Interview](https://drive.google.com/file/d/1u7xIdxKIDmV7KdyV_oXFFMNlypdXvH0Z/view)
+- [Hao's Interview](https://docs.google.com/document/d/1ZdsF6VrmAFp5-mC7FAeZnRvAzj8l-QuyD51_hcHAkE8/edit)
+- [Chelsie's Interview](https://docs.google.com/document/d/1xvSX4jv7sz7LyEeZe6zkFfOvF05LmomuyaNSnnb7-SA/edit)
+- [Sobhan's Interview](https://docs.google.com/document/d/1oUcWS5DhZDTj0U4qia5mtxHuQW9TE7-e8m4WW7FgFgE/edit)
+- [Xavier's Interview](https://docs.google.com/document/d/13zPqx-2OP-Y_PkLx0BCtGvJKX3T-nL6D0uJv2P9hxyc/edit)
+- [Elijah's Interview](https://docs.google.com/document/d/1nuInlGvq-utEF5_Zf5XDT6VQQ7RUvEf0gwpt4zehus0/edit)
+- [Michael's Interview](https://drive.google.com/file/d/1A-3qZLoEWbeDFGjG_eFyWNkcRbg9NS-R/view)
