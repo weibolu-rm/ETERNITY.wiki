@@ -1,6 +1,6 @@
 |Person|Role(s)|
 |---|---|
-|Elijah| |
+|Elijah|Back-End|
 |Michael|Front-End, Presenter|
 |Hao|Communication, Organizer|
 |Xavier|Documentation, LaTeX|
