@@ -2,6 +2,9 @@
 
 Here you can find a lot of information related to the ETERNITY project and the COMP 354 project as a whole.
 
+## [Glossary](https://github.com/weibolu-rm/ETERNITY/wiki/glossary)
+You'll be able to find definitions for terms used throughout the Wiki and project.
+
 ## [Tools](https://github.com/weibolu-rm/ETERNITY/wiki/Collaborative-Tools)
 On this page you will be able to find information about the tools used in the development of the ETERNITY project.
 
