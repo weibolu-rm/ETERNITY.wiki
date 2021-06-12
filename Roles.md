@@ -1,9 +1,10 @@
 |Person|Role(s)|
 |---|---|
-|Elijah|Back-End|
-|Michael|Front-End, Major Presenter|
-|Hao|Communication, Organizer|
-|Xavier|Documentation, LaTeX|
-|Sobhan|Documentation, Wiki, Use Cases|
 |Chelsie|Full-Stack|
+|Elijah|Back-End|
+|Hao|Communication, Organizer|
+|Michael|Front-End, Major Presenter|
 |Robert|Group Leader, Minor Presenter|
+|Sobhan|Documentation, Wiki, Use Cases|
+|Xavier|Documentation, LaTeX|
+
