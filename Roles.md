@@ -6,4 +6,4 @@
 |Xavier|Documentation, LaTeX|
 |Sobhan|Documentation, Wiki, Use Cases|
 |Chelsie|Full-Stack|
-|Robert|Group Leader, Presenter|
+|Robert|Group Leader, Minor Presenter|
