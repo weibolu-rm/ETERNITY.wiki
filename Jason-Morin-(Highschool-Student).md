@@ -1,6 +1,6 @@
 Jason is a high school student that is currently studying from home due to the pandemic. His classes range from French and English to Math and Physics. At first, he was quite pleased with the idea of not physically having to go to school. However, after a year, he is really missing hanging out with his peers. 
 
-To pass the time, he is trying to find alternatives to his everyday routines. He recently switched from using _Microsoft Word_ to _LaTex _to write his homeworks. He heard that it would be a useful tool to learn, and is enjoying the transition. After almost a year of online learning, he’s completely switched over to digital learning and is no longer using any physical paper unless he needs to draw a graph for Math.
+To pass the time, he is trying to find alternatives to his everyday routines. He recently switched from using _Microsoft Word_ to _LaTeX_ to write his homeworks. He heard that it would be a useful tool to learn, and is enjoying the transition. After almost a year of online learning, he’s completely switched over to digital learning and is no longer using any physical paper unless he needs to draw a graph for Math.
 
 Jason has no problem using the computer or learning new programs. He’s been using computers for as long as he remembers. In fact, he prefers using the computer as much as possible. For example, his notes are written and saved on Google Drive. This way, he can switch from his laptop to desktop at any time and still have access to his notes.
 
