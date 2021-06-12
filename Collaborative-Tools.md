@@ -15,7 +15,7 @@ It also allows everyone’s code to use the most up-to-date version of other tea
 
     **2. Project Management Features:** GitHub has a Kanban-like system integrated within, called GitHub Project. It allows collaborators to keep track of one another’s progress, and see the overall progress of the deliverables. It is also directly linked with GitHub's issue feature.
 
-    **3. Wiki Features:** GitHub has a built-in wiki feature that allows collaborators to create wikis and glossaries for their projects. Since a glossary is already a requirement for the deliverables, this seemed like a great feature to use.
+    **3. Wiki Features:** GitHub has a built-in wiki feature that allows collaborators to create wikis and glossaries for their projects. It's also a great place to keep documentation regarding the software. Since a glossary is already a requirement for the deliverables, this seemed like a great feature to use.
 
 - **Google Documents:** An online word processor. We chose it for the following reasons:
 
