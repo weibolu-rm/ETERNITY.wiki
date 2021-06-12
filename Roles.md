@@ -1,7 +1,7 @@
 |Person|Role(s)|
 |---|---|
 |Elijah|Back-End|
-|Michael|Front-End, Presenter|
+|Michael|Front-End, Major Presenter|
 |Hao|Communication, Organizer|
 |Xavier|Documentation, LaTeX|
 |Sobhan|Documentation, Wiki, Use Cases|
