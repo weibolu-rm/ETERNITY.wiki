@@ -13,7 +13,7 @@
     **1. Version Control:** GitHub builds off of Git, which is a version control system. By using GitHub we are adding version control to our work, allowing us to track positive and negative changes in the software and make changes accordingly.
 It also allows everyone’s code to use the most up-to-date version of other team member’s code. This helps avoid the needless redoing of previous work.
 
-    **2. Project Management Features:** GitHub has a Kanban-like system integrated within, called GitHub Project. It allows collaborators to keep track of one another’s progress, and see the overall progress of the deliverables.
+    **2. Project Management Features:** GitHub has a Kanban-like system integrated within, called GitHub Project. It allows collaborators to keep track of one another’s progress, and see the overall progress of the deliverables. It is also directly linked with GitHub's issue feature.
 
     **3. Wiki Features:** GitHub has a built-in wiki feature that allows collaborators to create wikis and glossaries for their projects. Since a glossary is already a requirement for the deliverables, this seemed like a great feature to use.
 
