@@ -16,7 +16,7 @@ These use cases are what a calculator can do directly. It does not rely on any e
 - Import Data Set
 - Input Mathematical Expression
 - Graph Function
-- Calculate Result
+- Calculate Mathematical Expression
 - Parse Input
 - Display Error
 - Clear Result
