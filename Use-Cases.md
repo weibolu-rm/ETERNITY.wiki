@@ -13,14 +13,14 @@ These use cases are based directly on what was mentioned in the interviews, as w
 
 # Low Level Use Cases
 These use cases are what a calculator can do directly. It does not rely on any external software. These were derived by analyzing the common aspects of the high level use cases, and simplifying them as much as possible.
-- Input Data Set
-- Input Number
-- Input Function
-- Input Operator
+- Import Data Set
+- Input Mathematical Expression
 - Graph Function
 - Calculate Result
-- Display Result
+- Parse Input
+- Display Error
 - Clear Result
-- Modify Colour
+- Save Result
+- Modify Calculator Colour
 
 
