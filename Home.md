@@ -17,6 +17,9 @@ This page includes the various personas and target audiences developed and brain
 ## [Iteration 1](https://github.com/weibolu-rm/ETERNITY/wiki/Iteration-1)
 This page contains the crucial information that relates to iteration 1. This involves both deliverable 1 and 2, as well as their respective requirements.
 
+## [Iteration 2](https://github.com/weibolu-rm/ETERNITY/wiki/Iteration-2)
+This page includes deliverables 3 and 4, and their requirements and details.
+
 ## [Roles](https://github.com/weibolu-rm/ETERNITY/wiki/Roles) and [Function Assignments](https://github.com/weibolu-rm/ETERNITY/wiki/Function-Assignments)
 These pages discuss how the work of the project was distributed amongst the collaborators. It also explains who worked on which functions.
 
