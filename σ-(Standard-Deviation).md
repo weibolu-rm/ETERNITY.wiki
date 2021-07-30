@@ -22,3 +22,5 @@ The implementation of standard deviation was inspired by its simple step-by-step
 7. Take the square root
  
 Since standard deviation must measure the distance of each point, its complexity is O(n). The first approach is very straightforward yet inconvenient when there is a large dataset. The second approach is more advantageous as we avoid calculating the mean, the difference from the mean, and the square of the difference from the mean. Therefore, the latter was implemented to calculate the standard deviation of a dataset.
+
+Reference: https://www.youtube.com/watch?v=0iA8okfx-E8&t=199s
