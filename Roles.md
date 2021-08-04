@@ -17,7 +17,7 @@
 |Chelsie|Full-Stack, Presenter|
 |Elijah|Back-End|
 |Hao|Communication, Organizer|
-|Michael|Front-End, Poster Designer|
-|Robert|Group Leader|
+|Michael|Front-End|
+|Robert|Group Leader, Poster Designer|
 |Sobhan|Documentation, Wiki, Use Cases, Presenter|
 |Xavier|Documentation, LaTeX|
