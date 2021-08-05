@@ -22,3 +22,11 @@ It also allows everyone’s code to use the most up-to-date version of other tea
     **1. Collaborative Ability:** Google Documents allows multiple collaborators to work on a single document at the same time. This allows more cohesion and enables the work to break down a large task into smaller chunks and work through it that way.
 
     **2. Cloud Functionality:** All Google Documents reside on the cloud, so all members access the same document. This creates a single source of information for collaborators, allowing everyone to stay on the same page. Or to jot down ideas in a relatively unformatted way. While GitHub could be used instead, its focus on source code limits the flexibility of the types of notes taken — an issue not present in Google Documents.
+
+- **Overleaf:** An online LaTeX editor that allows simultaneous editing by multiple collaborators. We chose it for the following reasons:
+
+    **1. Ease Of Use:** Overleaf provides countless packages and an easy-to-use LaTeX compiler that automatically generates a PDF whenever the document is saved. This reduces the build process for document creation, as everything is already in-place.
+    
+    **2. Portability:** Overleaf is a web application, so any computer or mobile device with internet access can edit it. This means it behaves the same way, regardless of the operating system — something which is critical, as our team uses a mixture of Windows and Unix-based operating systems.
+
+    **3. Simultaneous Editing:** Overleaf provides the unique ability that allows multiple collaborators to edit a document at a time. This reduces the time taken to write reports, as one collaborator could write one section while a second writes a different section in parallel. It also makes the editing process much easier and allows pair-editing.
