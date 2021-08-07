@@ -17,6 +17,8 @@ It also allows everyone’s code to use the most up-to-date version of other tea
 
     **3. Wiki Features:** GitHub has a built-in wiki feature that allows collaborators to create wikis and glossaries for their projects. It's also a great place to keep documentation regarding the software. Since a glossary is already a requirement for the deliverables, this seemed like a great feature to use.
 
+    **4. Pull Requests:** GitHub allows collaborators to create branches for their changes and to submit them as a pull request. These pull requests can then be viewed and improvements suggested before it is properly merged into the main branch. Thus acting as a form of code review.
+
 - **Google Documents:** An online word processor. We chose it for the following reasons:
 
     **1. Collaborative Ability:** Google Documents allows multiple collaborators to work on a single document at the same time. This allows more cohesion and enables the work to break down a large task into smaller chunks and work through it that way.
