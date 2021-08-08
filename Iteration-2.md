@@ -5,11 +5,11 @@ This involves an archived submission of (1) documentation (the final version of 
 
 ### To-Do
 - Refine D1 report.
-- Software design specifics.
+- ~Software design specifics.~
 - Algorithms and data structures used.
-- Decision making process.
-- Source code review results.
-- Test results.
+- ~Decision making process.~
+- ~Source code review results.~
+- ~Test results.~
 - Instructions for running the program.
 - Submit list of tasks.
 
