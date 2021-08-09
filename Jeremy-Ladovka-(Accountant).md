@@ -11,7 +11,8 @@ At work, Jeremy uses a computer and a plethora of software in order to successfu
 |Disabilities and restrictions|none|
 |Education|Masters, Accountancy|
 |Profession|Accountant|
-|Hobbies|Math, Soccer, watching movies, playing video games, going out with friends|
+|Likes|Physical Calculators|
+|Dislikes|None|
 |Location of use|Office / Home (Covid)|
 |Computer literacy|Very strong computer skills. Uses computers on a daily basis to perform both work related tasks and personal hobbies.|
 |Computer environment|Safari v14.1, Mac OS |
