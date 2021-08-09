@@ -13,7 +13,8 @@ Jason likes to customize his environment as much as possible, it is one of his m
 |Disabilities and restrictions|none|
 |Education|Current highschool student|
 |Profession|Student|
-|Hobbies|Building (customizing) computers, video games, watching Netflix|
+|Likes|Software, Portability, Customizability|
+|Dislikes|Physical Writing|
 |Location of use|home|
 |Computer literacy|Is very comfortable using computers, and a fast learner for new programs/ tools but not a power user.|
 |Computer environment|_Google Chrome 91.0.4472.77_ on _Windows 10_|
