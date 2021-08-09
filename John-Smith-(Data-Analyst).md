@@ -12,7 +12,7 @@ Due to his line of work as well as his educational background, John has consider
 |Education|Bachelor’s Degree in Physics, Data Analytics Certificate|
 |Profession|Data Analyst|
 |Likes|Data Visualization Software|
-|Dislikes| N/A|
+|Dislikes| None|
 |Location of use|Work|
 |Computer literacy|High: light scripting, python data analytics APIs, Database querying, Microsoft Office|
 |Computer environment|Windows 10|
