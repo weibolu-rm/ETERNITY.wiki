@@ -14,7 +14,7 @@ Jason likes to customize his environment as much as possible, it is one of his m
 |Education|Current highschool student|
 |Profession|Student|
 |Likes|Software, Portability, Customizability|
-|Dislikes|Physical Writing|
+|Dislikes|Analog Tools|
 |Location of use|home|
 |Computer literacy|Is very comfortable using computers, and a fast learner for new programs/ tools but not a power user.|
 |Computer environment|_Google Chrome 91.0.4472.77_ on _Windows 10_|
