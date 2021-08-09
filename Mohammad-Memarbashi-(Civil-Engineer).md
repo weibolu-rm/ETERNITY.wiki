@@ -12,7 +12,8 @@ He frequently uses software like MATLAB, Excel, and AutoCAD in his line of work,
 |Disabilities and restrictions|None|
 |Education|Master in Civil Engineering|
 |Profession|Civil Engineer|
-|Hobbies|Going out, cooking, and football.|
+|Likes|Specialized Mathematical Software, Feature-Rich Software, Physical Calculators|
+|Dislikes|Calculator Applications|
 |Location of use|Work Office|
 |Computer literacy|High computer skills. Is comfortable with doing some light programming and using more complex software.|
 |Computer environment|Firefox, Windows 10|
