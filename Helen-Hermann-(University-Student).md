@@ -11,7 +11,8 @@ While Helen uses a lot of math as part of her courses, she only really needs the
 |Disabilities and restrictions|None|
 |Education|Current chemistry undergraduate student|
 |Profession|Student, Part-time Blogger|
-|Hobbies|Writing, Activism, Films|
+|Likes|Accessibility, Ease-Of-Use|
+|Dislikes|Complicated Tools|
 |Location of use|Home, University|
 |Computer literacy|Medium computer skills. Likes using word processors and other programs on her computer.|
 |Computer environment|Safari, Mac OS|
