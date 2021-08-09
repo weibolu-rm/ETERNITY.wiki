@@ -11,7 +11,8 @@ His job consists mostly of collecting, analysing, and interpreting data for the 
 |Disabilities and restrictions|none|
 |Education|Master in Statistic|
 |Profession|Statistician|
-|Hobbies|Martial Art, bass guitar, Chess|
+|Likes|Feature-Rich Software|
+|Dislikes| Using Multiple Different Tools To Accomplish One Task|
 |Location of use|Work Office, online (COVID)|
 |Computer literacy|High computer skills. Software such as Excel, SQL Sentry. Online sites such as Wolfram alpha.|
 |Computer environment|Windows 10|
