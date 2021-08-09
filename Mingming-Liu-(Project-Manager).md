@@ -12,7 +12,8 @@ At work, because she needs to calculate a reasonable number of people for each p
 |Disabilities and restrictions|none|
 |Education|Master, Budget|
 |Profession|Project Manager|
-|Hobbies|Reading, Stay with her cat|
+|Likes|Fast Software, Web Applications|
+|Dislikes| None|
 |Location of use|Office / Home (Covid-19)|
 |Computer literacy|Strong computer skills. Use only at work|
 |Computer environment|Google Chrome 90.0.4430.212 on Windows 10|
